@@ -44,7 +44,7 @@ that call for different actions. This is a judgement call, not something the met
 ```bash
 pip install -r requirements.txt
 python customer_segmentation.py        # or --k 3
-pytest
+python -m pytest
 ```
 
 ## Limitations
